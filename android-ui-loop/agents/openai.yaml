@@ -1,0 +1,3 @@
+display_name: Android UI Loop
+short_description: Iterate Android UI from WSL Codex with a visible Windows emulator, installs, and screenshots.
+default_prompt: Use the Android UI Loop skill to set up a WSL Codex workflow for Android UI iteration with emulator screenshots and fast Compose feedback.
